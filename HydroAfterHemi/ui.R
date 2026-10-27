@@ -72,7 +72,10 @@ fluidPage(
       checkboxInput(inputId = "complications", label = "Surgical Complications?"),
       checkboxInput(inputId = "infection", label = "Infection?"),
       checkboxInput(inputId = "aseptic_meningitis", label = "Aseptic Meningitis?"),
-      checkboxInput(inputId = "evd", label = "EVD Usage?")
+      checkboxInput(inputId = "evd", label = "EVD Usage?"),
+      
+      br(),
+      "Internally-validated C-Index: 0.69"
       
     ),
     
